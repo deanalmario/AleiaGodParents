@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Uy, Nikki, Ninong ka ah!</title>
+<title>Uy, Kuya, Ninong ka ah!</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Great+Vibes&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -128,7 +128,7 @@ section{position:relative}
 
 <section id="hero">
  <div class="center" id="heroText">
-  <div class="uy fade" style="--d:.5s">Uy, Nikki,</div>
+  <div class="uy fade" style="--d:.5s">Uy, Kuya,</div>
   <div id="coverRole"></div>
   <div class="uy fade" style="--d:2.6s">ka ah!</div>
   <div class="rule fade" style="--d:3s"><span></span>&#9825;<span></span></div>
@@ -140,7 +140,7 @@ section{position:relative}
 <section id="letter" data-sticky>
  <div class="stage">
   <div class="center letter">
-   <div class="script dear write" data-at=".02">Dear Nikki,</div>
+   <div class="script dear write" data-at=".02">Dear Kuya,</div>
    <p class="fade" data-at=".14">You’re already a second father to Aleia, so asking you was the easiest choice we’ve ever made. From the very first day, you’ve held her like she was your own, and she lights up every time you walk through the door. Mae couldn’t ask for a better brother, and Aleia couldn’t ask for a better Tito.</p>
    <p class="fade" data-at=".34">As Aleia begins her journey of faith, we want her to grow up wrapped in the same love and protection you’ve always given our family. Keep watching over her, keep making her laugh, and be the steady shoulder she can lean on as she grows. So we’re asking: will you be her <span class="role">Ninong</span>?</p>
    <p class="fade" data-at=".6">And yes, teach her your games, from the button-mashing to the boss fights. Just let her win sometimes, ha! Sana pumayag ka. It would mean the world to us.</p>
@@ -159,7 +159,7 @@ section{position:relative}
   </div>
   <div class="tease" id="tease" aria-live="polite"></div>
   <div class="thanks" aria-live="polite">
-   <div class="script" style="font-size:clamp(46px,12vw,76px)">Salamat, Ninong Nikki!</div>
+   <div class="script" style="font-size:clamp(46px,12vw,76px)">Salamat, Ninong Kuya!</div>
    <p class="it" style="font-size:20px;margin-top:8px">Aleia is so happy. Keep scrolling for the date.</p>
    <form class="note" id="note">
     <label class="caps" for="noteText" style="color:var(--green)">Leave Aleia a little note</label>
@@ -207,7 +207,7 @@ const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const role=(location.hash||'').slice(1).toLowerCase();
 const R='Ninong';
 $$('.role').forEach(e=>e.textContent=R);
-document.title='Uy, Nikki, Ninong ka ah!';
+document.title='Uy, Kuya, Ninong ka ah!';
 $('#coverRole').innerHTML='<div class="script big write" style="--d:1s;font-size:clamp(90px,26vw,170px)">'+R+'</div>';
 requestAnimationFrame(()=>$$('#hero .fade,#hero .write').forEach(e=>e.classList.add('in')));
 
@@ -332,7 +332,7 @@ function burst(n,x,y){
    SETUP: replace PUT-YOUR-EMAIL-HERE below with your email (or the FormSubmit alias). */
 const INBOX='deanalmario@gmail.com';
 const MAIL='https://formsubmit.co/ajax/'+INBOX;
-const WHO='Nikki';
+const WHO='Kuya';
 const t0=Date.now();
 function tell(subject,fields){
  if(INBOX.startsWith('PUT-'))return Promise.resolve(false);
